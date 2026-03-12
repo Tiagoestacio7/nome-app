@@ -1,4 +1,5 @@
 import './App.css'
+import Saudaçao from './components/Saudaçao'
 
 const nome = "Tiago"
 const logado = false
@@ -11,8 +12,11 @@ function App() {
       <p className='paragrafo'>Utilizando o Vite</p>
 
       <h3>Olá, meu nome é {nome}</h3>
-      <h3>Idade: {20+5}</h3>
-      {logado ? <p>Usurário logado</p> : <p>Faça login</p>}
+      <h3>Idade: {20 + 5}</h3>
+
+      <Saudaçao
+        logado={logado}
+      />
     </>
   )
 }
